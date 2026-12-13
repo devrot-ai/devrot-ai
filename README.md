@@ -1,1 +1,1 @@
-Kanishk Chhoker  AI Infrastructure & Applied ML Engineer
+ AI Infrastructure & Applied ML Engineer
